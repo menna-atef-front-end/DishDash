@@ -1,0 +1,416 @@
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width : 0px) and (max-width: 576px) { 
+    /* Start Navbar  */
+    .humburgar{
+        display: block;
+    }
+    .humburgar.active .bar:nth-child(2){
+        opacity: 0;
+    }
+    .humburgar.active .bar:nth-child(1){
+        transform: translateY(8px) rotate(45deg);
+    }
+    .humburgar.active .bar:nth-child(3){
+        transform: translateY(-8px) rotate(-45deg);
+    }
+    .nav-menu{
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        gap: 0;
+        flex-direction: column;
+        background-color: #FBA518;
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+    }
+    .nav-item {
+        margin: 16px 0;
+    }
+    .nav-menu.active{
+        left: 0;
+    }
+    .nav-link{
+        color: black;
+    }
+    /* End navbar */
+    /* Start Container */
+    .container{
+        width: 100%;
+        height: 700px;
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+    .contentDash h1{
+        font-size: 31px;
+    }
+    .explore{
+        width: 155px;
+    }
+    .chef{
+        width: 300px;
+    }
+    /* End Container  */
+    /* Start Popular Recipes  */
+    .popularRecipes{
+        height: 1773px;
+    }
+    .blocksRecipes{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .PopularYou{
+        font-size: 25px;
+    }
+    .blockRecipe{
+        width: 307px;
+        margin-top: 20px;
+        height: 350px; 
+    }
+    .recipeImg{
+        width: 228px;
+        height: 181px;
+        left: 38px;
+    }
+    .nameRecipe{
+        left: 37px;
+        font-size: 21px;
+    }
+    .txtBlockrecipes{
+        width: 255px;
+        position: relative;
+        top: 24px;
+        left: 37px;
+    }
+    .seeFullDetails,.seeFullDetail{
+        left: 35px;
+        width: 218px;
+        height: 37px;
+    }
+    .discoverRecipeTxt{
+        width: 411px;
+        font-size: 17px;
+        margin-top: 8px;
+    }
+    /* End Popular Recipes  */
+    /* Start Galley sider */
+    .sider {
+        height: 516px;
+        overflow: hidden;
+    }
+    .gallery{
+        width: 535px;
+    }
+    .textCuisine{
+        width: 341px;
+    }
+    .oneImg, .twoImg , .threeImg{
+        height: 217px;
+    }
+    .back, .next {
+        width: 39px;
+        left: -20px;
+    }
+    /* End Galley sider */
+    /* Start Contest  */
+    .joinContest{
+        height: 600px;
+        flex-direction: column-reverse;
+        justify-content: center;
+        align-items: center;
+    }
+    .divJoin{
+        text-align: center;
+        margin-top: 46px;
+    }
+    /* end Contest  */
+    /* Start Recipe Collection */
+
+    .recipeBlocks{
+        flex-wrap: wrap;
+        margin-top: 22px;
+    }
+    .fourblockRecipe{
+        width: 13rem;
+        margin-bottom: 20px;
+    }
+    .imgBlocks{
+        width: 11rem;
+        height: 10rem;    
+    }
+    .Plemon{
+        font-size: 16px;
+    }
+    .paraLemon {
+        width: 192px;
+        font-size: 12px;
+    }
+    .Line {
+        width: 11rem;
+    }
+    .minBlock {
+        font-size: 12px;
+        margin-left: 4px;
+    }
+    .seeAllRecipes{
+        margin-top: 40px;
+        margin-bottom: 20px;
+    }
+    /* End Recipe Collection */
+   
+}
+
+
+ /* Medium devices (tablets, 768px and up) */
+@media (min-width : 577px) and (max-width: 768px) { 
+    /* Start Navbar  */
+    .humburgar{
+        display: block;
+    }
+    .humburgar.active .bar:nth-child(2){
+        opacity: 0;
+    }
+    .humburgar.active .bar:nth-child(1){
+        transform: translateY(8px) rotate(45deg);
+    }
+    .humburgar.active .bar:nth-child(3){
+        transform: translateY(-8px) rotate(-45deg);
+    }
+    .nav-menu{
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        gap: 0;
+        flex-direction: column;
+        background-color:#FBA518;
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+    }
+    .nav-item {
+        margin: 16px 0;
+    }
+    .nav-menu.active{
+        left: 0;
+    }
+    /* Start Container */
+    .container{
+        width: 100%;
+        height: 700px;
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+    .contentDash h1{
+        font-size: 31px;
+    }
+    .explore{
+        width: 155px;
+    }
+    .chef{
+        width: 327px;
+    }
+    /* End Container  */
+    /* Start Popular Recipes  */
+    .popularRecipes{
+        height: 822px;
+    }
+    .blocksRecipes{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .blockRecipe {
+        width: 33%;
+        margin-bottom: 20px;
+    }
+    /* Start Galley sider */
+    .sider {
+        width: 100%;
+        height: 613px;
+        background-color: white;
+    }
+    .gallery{
+        width: 700px;
+    }
+    .textCuisine{
+        width: 341px;
+    }
+    .oneImg, .twoImg , .threeImg{
+        height: 290px;
+        width: 190px;
+    }
+    .back, .next {
+        width: 39px;
+        left: -20px;
+    }
+    /* End Galley sider */
+    /* Start Recipe Collection */
+        .recipeCollectionContainer{
+            height: 63rem;
+        }
+        .recipeBlocks{
+            flex-wrap: wrap;
+            margin-top: 22px;
+        }
+        .fourblockRecipe{
+           margin-bottom: 20px; 
+        }
+        .seeAllRecipes{
+            margin-top: 355px;
+        }
+    /* End Recipe Collection */
+    
+    }
+
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width : 769px) and (max-width: 992px) { 
+    .nav-menu {
+        gap: 21px;
+    }
+    button{
+        width: 147px;
+        height: 35px;
+        color: white;
+        background-color: #F2994A;
+        border: none;
+        border-radius: 10px;
+    }
+    /* Start Popular Recipes  */
+    .blockRecipe {
+        width: 178px;
+        margin-top: 20px;
+        height: 292px;
+    }
+    .recipeImg{
+        width: 149px;
+    }
+    .nameRecipe{
+        font-size: 20px;
+    }
+    .txtBlockrecipes{
+        top: 25px;
+        font-size: 13px;;
+        width: 168px;
+    }
+    .seeFullDetails,.seeFullDetail{
+        position: relative;
+        top: 34px;
+        left: 14px;
+        width: 155px;
+    }
+    /* Start Galley sider */
+    .sider {
+        width: 100%;
+        height: 613px;
+        background-color: white;
+    }
+    .gallery{
+        width: 100%;
+    }
+    .textCuisine{
+        width: 341px;
+    }
+    .oneImg, .twoImg , .threeImg{
+        height: 293px;
+        width: 260px;
+        margin-left: 10px;
+    }
+    .back, .next {
+        width: 39px;
+        left: -20px;
+    }
+    /* End Galley sider */
+    /* Start Recipe Collection */
+    .recipeCollectionContainer{
+        height: 65rem;
+    }
+    .recipeBlocks{
+        flex-wrap: wrap;
+        margin-top: 22px;
+    }
+    .fourblockRecipe{
+        margin-bottom: 20px; 
+     }
+     .seeAllRecipes{
+         margin-top: 373px;
+         margin-left: -12px;
+     }
+ /* End Recipe Collection */
+}
+
+ /* X-Large devices (large desktops, 1200px and up) */
+@media (min-width : 993px) and (max-width: 1200px) { 
+     /* Start Popular Recipes  */
+     .blockRecipe {
+        width: 222px;
+        height: 313px;
+    }
+    .recipeImg{
+        width: 195px;
+        height: 142px;
+    }
+    .seeFullDetails,.seeFullDetail{
+        top: 40px;
+        left: 13px;
+        width: 162px;
+    }
+    .txtBlockrecipes{
+        width: 215px;
+    }
+    /* Start Recipe Collection */
+    .recipeCollectionContainer{
+        height: 42rem;
+    }
+    .fourblockRecipe{
+        width: 237px;
+        margin-top: 31px;
+     }
+     .imgBlocks{
+        width: 13rem;    
+    }
+    .Plemon{
+        font-size: 19px;
+    }
+    .paraLemon {
+        width: 201px;
+        font-size: 14px;
+    }
+    .Line {
+        width: 12rem;
+    }
+    .minBlock {
+        font-size: 14px;
+    }
+    .seeAllRecipes{
+        margin-top: 21px;
+    }
+   
+ }
+
+ /* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width : 1201px) and (max-width: 1400px) {  
+    /* Start Popular Recipes  */
+    .blockRecipe {
+        width: 265px;
+        height: 313px;
+    }
+    .recipeImg{
+        width: 232px;
+        height: 142px;
+    }
+    .seeFullDetails,.seeFullDetail{
+        top: 40px;
+        left: 13px;
+        width: 162px;
+    }
+    .txtBlockrecipes{
+        width: 215px;
+    }
+}

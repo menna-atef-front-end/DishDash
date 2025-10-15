@@ -1,0 +1,406 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header {
+    background-color: white;
+    border-bottom: 1px solid gainsboro;
+}
+li {
+    list-style: none;
+}
+a {
+    color: black;
+    text-decoration: none;
+}
+/* Start navbar */
+.navbar {
+    min-height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+}
+.nav-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+.nav-branding {
+    font-size: 2rem;
+    font-weight: bold;
+}
+.nav-link {
+    transition: 0.7s ease;
+    font-size: 18px;
+    font-weight: bold;
+}
+.nav-link:hover {
+    color: #E52020;
+    font-weight: bold;
+}
+.LastetConest{
+    width: 129px;
+    height: 37px;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    background-color: #E52020;
+}
+.humburgar {
+    display: none;
+    cursor: pointer;
+}
+.bar{
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background-color: #FBA518;
+}
+/* End navbar */
+/* Start Container */
+.container{
+    width: 100%;
+    height: 400px;
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.contentDash{
+    width: 350px;
+}
+.contentDash h1 {
+    color: #FBA518;
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+.contentDash p {
+    line-height: 25px;
+}
+.chef{
+    width: 350px;
+    border-radius: 10px;
+}
+.explore{
+    width: 180px;
+    height: 37px;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    background-color: #E52020;
+    margin-top: 20px;
+}
+/* Start Popular Recipes  */
+.popularRecipes{
+    width: 100%;
+    height: 500px;
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.popularRecipes h2 {
+    font-size: 30px;
+}
+.contextRecipes{
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 20px;
+}
+.discoverRecipeTxt{
+    width: 535px;
+    color: gray;
+    margin-top: 17px;
+}
+.blocksRecipes{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.blockRecipe {
+    width: 15%;
+    height: 310px;
+    background-color: white;
+    margin-left: 20px;
+    border-radius: 20px;
+}
+.txtBlockrecipes{
+    width: 182px;
+    position: relative;
+    top: 33px;
+    left: 17px;
+}
+.recipeImg{
+    width: 200px;
+    height: 134px;
+    position: relative;
+    left: 15px;
+    top: 15px;
+    border-radius: 9px;
+}
+.nameRecipe{
+    position: relative;
+    top: 21px;
+    left: 17px;
+    font-size: 24px;
+    font-weight: bold;
+}
+.seeFullDetails,.seeFullDetail{
+    position: relative;
+    top: 42px;
+    left: 18px;
+    width: 189px;
+    height: 30px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+.seeFullDetails{
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+.seeFullDetail{
+    background-color: #E52020;
+    color: white;
+    border: none;
+}
+/* Start Galley sider */
+.sider{
+    width: 100%;
+    height: 680px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.textGallery {
+    text-align: center;
+    margin-top: 60px;
+}
+.exploreCuisine{
+    font-size: 30px;
+    font-weight: bold;
+}
+.textCuisine{
+    color: gray;
+    margin-top: 17px;
+    font-size: 20px;
+}
+
+.gallery{
+    margin-top: 40px;
+    width : 900px;
+    display: flex;
+    overflow-x: scroll ;
+}
+.gallery div {
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-gap: 20px;
+    padding: 10px;
+    flex: none;
+}
+.oneImg, .twoImg , .threeImg{
+    width: 100%;
+    height: 382px;
+    border-radius: 20px;
+}
+.gallery::-webkit-scrollbar{
+    display: none;
+}
+.back , .next{
+    width: 50px;
+    position: relative;
+    left: -25px;
+    top: 11px;
+}
+.oneImg:hover, .twoImg:hover , .threeImg:hover {
+    filter: grayscale(0);
+    cursor: pointer;
+    transform: scale(1.1);
+}
+/* End Galley sider */
+/* Start Contest  */
+.joinContest{
+    width: 100%;
+    height: 400px;
+    background-color: beige;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.joinImg{
+    width: 270px;
+    border-radius: 50%;
+    box-shadow: 0px -1px 15px 1px #da6910;
+}
+.txtJoin , .txtunderJoin {
+    margin-bottom: 20px;
+}
+.txtJoin{
+    font-size: 30px;
+    font-weight: bold;
+}
+.txtunderJoin{
+    font-size: 20px;
+    width: 340px;
+    color: gray;
+}
+.contestbutton{
+    background-color: #E52020;
+    color: white;
+    border: none;
+    width: 200px;
+    height: 30px;
+    border-radius: 6px;
+}
+/* End Contest  */
+/* Start Recipe Collection */
+.recipeCollectionContainer{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.recipeCollectionTXt{
+    text-align: center;
+    margin-top: 30px;
+}
+.recipetxt1{
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.recipeParagraph {
+    color: gray;
+    width: 400px;
+    
+}
+.recipeBlocks{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.fourblockRecipe{
+    width: 17rem;
+    height: 24rem;
+    background-color: white;
+    border-radius: 15px;
+    border: 1px solid rgb(183, 183, 183);
+}
+.activeBlock{
+    border: 1px solid #E52020;
+    background-color: #E52020;
+    color: white;
+}
+.imgBlocks{
+    width: 15rem;
+    height: 11rem;
+    position: relative;
+    left: 14px;
+    top: 20px;
+    border-radius: 10px;
+}
+.Plemon{
+    margin-top: 28px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.paraLemon , .Plemon , .Line  {
+    margin-left: 13px;
+}
+.paraLemon {
+    margin-top: 5px;
+    width: 259px;
+    font-size: 15px;
+}
+.Line {
+    width: 15rem;
+    height: 0.5px;
+    background-color: gray;
+    margin-top: 8px;
+    opacity: 0.5;
+}
+.activeLine{
+    background-color: white;
+}
+.minBlock {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 10px;
+}
+.minBlock li {
+    list-style-type: disc;
+}
+.seeAllRecipes{
+    width: 200px;
+    height: 45px;
+    background-color: #e52020;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    border-radius: 7px;
+    margin: 3px;
+    transition: 1s;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+.seeAllRecipes:hover{
+    transform: scale(1.1);
+    letter-spacing: 1px;
+}
+    
+/* End Recipe Collection */
+
+/* Start Footer */
+.cookFooter {
+    width: 100%;
+    height: 274px;
+    background-color: black;
+    color: white;
+}
+.DishDash {
+    text-align: center;
+}
+.dish {
+    font-size: 35px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    padding-top: 63px;
+}
+
+.ulFooter {
+    display: flex;
+    justify-content: center;
+    margin-top: -8px;
+}
+.ulFooter li {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.copyDiv {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+.copyDiv p {
+    font-size: 16px;
+}
+i {
+    font-size: 20px;
+    margin-left: 10px;
+}
